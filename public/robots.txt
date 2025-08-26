@@ -1,0 +1,6 @@
+# Allow all major search engines
+User-agent: *
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /admin/
+
